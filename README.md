@@ -1,4 +1,4 @@
-参考来源是"https://github.com/coldsofttech/CorneaShell/tree/main"
+- **** —— 来源提供 `cornea` / `cornea-shell` 的本地静态服务与窗口渲染能力。项目地址：<https://github.com/coldsofttech/CorneaShell>
 根据自己的要求让大肥鱼编写打包生成的，利用msedgewebview2打开html文件，根据需求取消地址栏，取消弹窗，取消网络访问
 直接双击无窗口，文件选择软件打开才出现窗口
 # ️ Cornea Viewer
