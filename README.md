@@ -1,4 +1,4 @@
-来源提供 `cornea/cornea-shell` 。项目地址：<https://github.com/coldsofttech/CorneaShell>
+来源提供 `coldsofttech/cornea-shell` 。项目地址：<https://github.com/coldsofttech/CorneaShell>
 
 根据自己的要求让大肥鱼编写打包生成的，利用msedgewebview2打开html文件，根据需求取消地址栏，取消弹窗，取消网络访问
 
@@ -7,7 +7,7 @@
 直接双击无窗口，文件选择软件打开才出现窗口
 # ️ Cornea Viewer
 
-一个基于 `cornea/cornea-shell` 的轻量级本地 HTML 查看器。支持将 HTML 文件或文件夹直接拖拽到打包好的 `.exe` 文件上，即可在安全的独立窗口中预览，并自动拦截外部网络请求。
+一个基于 `coldsofttech/cornea-shell` 的轻量级本地 HTML 查看器。支持将 HTML 文件或文件夹直接拖拽到打包好的 `.exe` 文件上，即可在安全的独立窗口中预览，并自动拦截外部网络请求。
 
 ## ️ 整体打包架构
 
