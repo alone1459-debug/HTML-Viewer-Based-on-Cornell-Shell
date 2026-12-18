@@ -191,7 +191,4 @@ pyinstaller --onefile --windowed --name CorneaViewer launcher.py
 
 ---
 
-##  License
-
-本项目基于 MIT License 开源。
 
